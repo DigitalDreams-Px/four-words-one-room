@@ -5,8 +5,10 @@ Writes one line -- a sentence said out loud in a room and instantly
 regretted -- to the make.fun output path, using only the standard library.
 """
 
+# Writes the four-words-one-room entry line to the make.fun output path.
 import os
 
+# The entry text: one line said out loud in a room and instantly regretted.
 LINE = (
     "'If nobody else is going to say it, that deadline is a fantasy "
     "\u2014' and then I saw the whole room staring at me."
